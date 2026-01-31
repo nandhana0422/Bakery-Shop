@@ -1,0 +1,448 @@
+/* style.css */
+    
+     /* General page layout*/
+     body
+     {
+        background-color: lightblue;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     background-image: url('bakery__shop.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+     position: relative;
+     }
+    body::before
+    {
+        content: ""; 
+        background-image: url('bakery__shop.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+        position: fixed;
+        top:0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        filter: blur(50px);
+        opacity:0.5 ;
+        z-index: -1;
+
+    }
+
+     /* Headings */
+     h1
+     {
+        color: black;
+        text-align: center;
+        font-size: x-larger;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+       padding-bottom: auto;
+        margin-inline-start: 100px;
+        margin-inline-end: 100px;
+        
+        }
+
+     /* Paragraphs */
+     p
+     {
+        font-size: large;
+      font-family:Georgia, 'Times New Roman', Times, serif;
+      text-align: center;
+      }
+
+     /* Links */
+     a
+     {
+        text-decoration: none;
+      color: black;
+      font-family:Georgia, 'Times New Roman', Times, serif;
+      font-size: medium;
+    }
+
+     /* Navbar */
+     .navbar 
+     {
+        /* Mouse over link */
+        a:hover{
+            color:red;
+            }
+        /* Selected Link */
+        a:active{
+            color:greenyellow;
+        }
+         }
+
+
+     /* Styles for each page */
+
+     /* menu */
+     body.menu
+     {
+     background-color:rgb(214, 171, 141);
+    color: black;
+    font-size: large;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-image: url('menu img.jpg') ;
+    }
+
+    /* Heading */
+    h2
+    {
+        color: black;
+        text-align: left;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: x-larger;
+    }
+    
+    
+    
+    
+    
+    
+
+    .subhead
+    {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 10px;
+     
+      
+
+      }
+
+      .subhead a
+      {
+        color: black;
+        margin-left: 15px;
+        text-decoration: none;
+        font-size: medium;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+     }
+
+     /* Paragraph */
+     .menu p
+     {
+        font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: large; 
+    font-weight: 200 ;
+    color: black ;
+    text-align: left;
+     margin-bottom: 20px;
+      }
+
+    /* Menu Table */
+    .menu td
+    {
+        text-align: center;
+    margin-left:50px; 
+    background-color: whitesmoke; 
+     }
+
+     .menu table
+     {
+        background-color: black;
+        width:20%;
+        
+    }
+     .menu thead td
+     {
+        background-color: whitesmoke;
+    color: red;
+    }
+
+    
+
+
+    /* Service */
+    .service
+    {
+        background-color: wheat;
+    color: black;
+    font-size: large;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 20px;
+    background-image: url('service img.jpg');
+    }
+
+    /* Heading */
+    h3
+    {
+        color: black;
+        text-align: left;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: x-larger;
+    
+    }
+
+    /* Paragraph */
+    .service p
+    {
+        font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: large;
+    font-weight: 200;
+    color: black;
+    text-align: left;
+    margin-bottom: auto;
+    }
+
+    /* Ordered List */
+    .service ol
+    {
+        font-size: large;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: left;
+    color: black;
+    }
+
+
+    /* Location */
+    .location
+    {
+        background-color: rgb(172, 172, 209);
+    color: black;
+    font-size: large;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding: 20px; 
+    background-image: url('location img.jpg'); 
+    }
+
+    /* Heading */
+    h4
+    {
+        color:black;
+        text-align: left;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+
+    }
+
+    /* Paragraph */
+    .location p 
+    {
+        font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: large;
+    font-weight: 200;
+    color: black;
+    text-align: left;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    } 
+    
+    /* Contact */
+    .contact
+    {
+        background-color: rgb(231, 226, 226);
+    color: black;
+    font-size: large;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding: auto; 
+    background-image: url('contact img.jpeg');
+    }
+
+    /* Heading */
+    h5
+    {
+        color: black ;
+        text-align: left;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    
+
+    }
+
+     /* Unordered List */
+    .contact ul
+    {
+        font-size: large;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: left;
+    color: black;
+    }
+    
+
+    /* Feedback */
+    body.feedback
+    {
+        background-color: rgb(52, 154, 189);
+    color: black;
+    font-size: large;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding: 20px; 
+    background-image: url('feedback img.jpeg');
+    
+    }
+
+    /* Heading */
+    h6
+    {
+        color: black;
+    text-align: left;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    
+    }
+
+        /* Paragraph */
+    body.feedback p
+    {
+        font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: large;
+    font-weight: 200;
+    color: black;
+    text-align: left ;
+    margin-top: auto;
+     } 
+
+     /* Thankyou */
+
+ .container
+ { 
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0,2);
+    text-align: center;
+    animation: popup 1s ease forwards;
+
+ }
+
+ .thank-text
+ {
+    font-size: 3rem;
+    color:black;
+    animation: bounce 2s infinite;
+}
+
+.sub-text
+{
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: black;
+}
+
+.home-btn
+{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background 0.3 ease,transform 0.2 ease;
+}
+
+.home-btn:hover
+{
+    color:red;
+/* Selected Link */
+     a:active{
+            color:greenyellow;
+     }
+}
+
+
+
+@keyframes popup
+{  from
+    { 
+        transform:scale(0.5);
+        opacity: 0;
+}
+   to
+   {
+    transform: scale(1);
+    opacity: 1;
+}
+}
+
+@keyframes bounce
+{
+    0%,100%
+    {
+        translate: translateY(0);
+ }
+ 50%
+ {
+    transform: translateY(-10px);
+ }
+}
+
+/* Footer */
+.footer
+{
+    background-color: aliceblue;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    position: relative;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.footer p
+{
+    margin: 5px 0;
+}
+.soc-i
+{
+    margin-top: 10px;
+}
+.soc-i a
+{
+    text-decoration: none;
+    color: black;
+    font-size: 1.5rem;
+    margin:0 10px;
+    transition: transform 0.3s ease;
+}
+.soc-i a:hover
+{
+    transform: scale(1.2);
+}
+
+
+
+/* Responsive Design  */
+@media  (min-width:100px) and (max-width:700px)
+{
+    .navbar
+    {
+        flex-direction: column;
+        align-items: center;
+    }
+    .menu table
+    {
+        grid-template-columns: 1fr;
+    }
+    h1
+    {
+        font-size: 2rem;
+    }
+    p
+    {
+        font-size: 1rem;
+    }
+}
+
+@media (min-width:50px) and (max-width:500px)
+{
+    .body{
+        padding: 10px;
+    }
+    .navbar a
+    {
+        display: block;
+        margin: 5px 0;
+    }
+}
+
+
+
+
+
+
+ 
+    
+
+
+    
+    
